@@ -2,6 +2,4 @@
 
 namespace IgniteLabs\PayBridge;
 
-class PayBridgeClass
-{
-}
+class PayBridgeClass {}
